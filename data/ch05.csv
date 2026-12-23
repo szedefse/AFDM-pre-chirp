@@ -1,0 +1,6 @@
+loss_term,coefficient
+regression,1.0
+ranking,0.05
+set_overlap,0.25
+set_energy,0.08
+circular_diversity,0.02

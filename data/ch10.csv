@@ -1,0 +1,6 @@
+category,blocks,share_of_all
+both_hit,42399,0.56532
+neural_only,15276,0.20368
+derivative_only,9951,0.13268
+both_miss,7374,0.09832
+recovered_from_both_miss,1851,0.02468

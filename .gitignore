@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+/source/
+/preview/
+/runs/
+/local_*.npz
+/archive_*.npz
+/newfit_*.npz
+/*.csv
+.venv/
+.DS_Store
+Thumbs.db
